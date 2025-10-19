@@ -1,0 +1,40 @@
+.chat{
+    background-color: rgb(224, 202, 173);
+    margin:18px;
+    height:45 vh;
+    width:400px;
+    border-radius: 10px;
+    display: grid;
+    grid-template-rows: repeat(2);
+  
+}
+.msg{
+    background-color: dodgerblue;
+    color:yellow;
+border:12px solid burlywood;
+margin-left:12px;
+border-radius: 10px;
+font-weight: 700;
+font-size:24px;
+
+}
+body {
+  /* background-color: lightblue; */
+  display: grid;
+  justify-content: space-between;
+ flex-direction: column;
+
+}
+h1 {
+  color: darkblue;
+}
+p{
+  font-weight: 700;
+  font-style: italic;
+  font-size: medium;
+border:10px solid transparent;
+/* margin:10px; */
+padding: 2.8px;
+border-radius: 5%;
+}
+
